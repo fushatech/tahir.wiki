@@ -4,4 +4,4 @@ As modesty standards have deteriorated, it has become impossible to avoid imperm
 ## Table of Contents
 
 1. [Features](https://github.com/fushatech/tahir/wiki/Features)
-2. Changelog
+2. [Changelog](https://github.com/fushatech/tahir/wiki/Changelog)
