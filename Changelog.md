@@ -4,6 +4,7 @@
 * Changed CSS ID from 'GAB' to 'tahir'
 * Added "!important' to img, video, iframe blur CSS
 * Alt-K unblur method updated (using cssText, not filter)
+* Updated manifest.json versioning to 1.0.3
 
 ### Version 1.0.4
 * Alt-K now reblurs
